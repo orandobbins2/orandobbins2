@@ -1,33 +1,44 @@
 # Infrastructure engineering and IT automation
 
-I use PowerShell and Excel to investigate infrastructure health, automate deployments, and plan licensing purchases. My first licensing tool grew out of a question colleagues kept asking me. **How many licenses do we actually need to buy?**
+I manage Microsoft 365, hybrid identity, and virtual infrastructure. I build PowerShell tools to automate deployments and diagnose performance issues, and Excel models to help IT teams decide what to buy.
 
-## [License Intelligence v2](https://github.com/orandobbins2/License-Intelligence)
+## Featured projects
 
-A failed group assignment can coexist with a working direct license. I built this audit to trace both paths before recommending a purchase. The offline demo uses **10,000 fictional identities across eight departments**. Explore department costs, review individual seats, and test a six-month capacity forecast.
+All four demos run offline with synthetic data. Select a preview to explore the project.
 
-[![License Intelligence dashboard showing projected E5 consumption, annual costs and purchase decisions for a fictional tenant](https://raw.githubusercontent.com/orandobbins2/License-Intelligence/main/demo/dashboard.png)](https://github.com/orandobbins2/License-Intelligence)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/orandobbins2/License-Intelligence">License Intelligence v2</a></h3>
+<a href="https://github.com/orandobbins2/License-Intelligence"><img src="https://raw.githubusercontent.com/orandobbins2/License-Intelligence/main/demo/dashboard.png" width="100%" alt="Microsoft 365 licensing dashboard with demand and cost projections"></a>
+<p>I built this audit to answer a recurring question. How many licenses do we actually need to buy? Trace duplicate requests and failed assignments across 10,000 identities.</p>
+<a href="https://github.com/orandobbins2/License-Intelligence/archive/refs/heads/main.zip">Download the PowerShell demo</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/orandobbins2/Virtual-Infrastructure-Licensing">Virtual Infrastructure Licensing</a></h3>
+<a href="https://github.com/orandobbins2/Virtual-Infrastructure-Licensing"><img src="https://raw.githubusercontent.com/orandobbins2/Virtual-Infrastructure-Licensing/main/Quote.png" width="100%" alt="Excel purchase estimate for Windows Server and SQL Server"></a>
+<p>See how using licenses already on hand cuts a modeled Windows Server purchase by $6,400. I checked all 4,096 edition combinations across 12 hosts.</p>
+<a href="https://github.com/orandobbins2/Virtual-Infrastructure-Licensing/raw/refs/heads/main/Licensing.xlsx">Download the Excel model</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/orandobbins2/VMware-Health">VMware Health</a></h3>
+<a href="https://github.com/orandobbins2/VMware-Health"><img src="https://raw.githubusercontent.com/orandobbins2/VMware-Health/main/demo/Preview.png" width="100%" alt="VMware health checks for CPU, storage and missing telemetry"></a>
+<p>Is a VM busy or waiting for CPU time? Compare daily and weekly CPU load with CPU Ready and investigate gaps in the data across 120 VMs.</p>
+<a href="https://github.com/orandobbins2/VMware-Health#reproduce-an-investigation">Walk through the investigation</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/orandobbins2/Wireless-Rollout">Wireless Rollout</a></h3>
+<a href="https://github.com/orandobbins2/Wireless-Rollout"><img src="https://raw.githubusercontent.com/orandobbins2/Wireless-Rollout/main/demo/Preview.png" width="100%" alt="Wireless deployment timeline with recovery and connection checks"></a>
+<p>A successful profile change can still leave a device offline. Replay a 120-device rollout and trace retries, rollback, and 20 unverified connections.</p>
+<a href="https://github.com/orandobbins2/Wireless-Rollout#walk-the-evidence">Trace a failed deployment</a>
+</td>
+</tr>
+</table>
 
-**Try a scenario.** [Download the project](https://github.com/orandobbins2/License-Intelligence/archive/refs/heads/main.zip), extract it, and open `demo/License-Intelligence.html`. In **Demand planner**, select E5, enter **60** under **Reclaim from review**, and calculate. The first 25 seats cover existing overuse. The remaining 35 go toward 182 new requests. The order falls from **207 to 147 seats**, avoiding **$40,320** in annual purchases at the illustrative rate.
+## Technical expertise
 
-[Explore the PowerShell engine](https://github.com/orandobbins2/License-Intelligence/blob/main/Engine.ps1) · [Read the calculation rules](https://github.com/orandobbins2/License-Intelligence/blob/main/Methodology.md) · [Review the 80 checks](https://github.com/orandobbins2/License-Intelligence/blob/main/Test.ps1)
-
-## [Virtual Infrastructure Licensing](https://github.com/orandobbins2/Virtual-Infrastructure-Licensing)
-
-**When does the more expensive edition cost less to buy?** In this Excel model, switching one host to Standard uses licenses already on hand and reduces the Windows Server purchase by **$6,400**. The example uses invented prices, 12 fictional hosts and 107 VMs. I checked the allocation against all 4,096 edition combinations.
-
-[See the decision for node-11](https://github.com/orandobbins2/Virtual-Infrastructure-Licensing/blob/main/Environments.png) · [Download the Excel model](https://github.com/orandobbins2/Virtual-Infrastructure-Licensing/raw/refs/heads/main/Licensing.xlsx) · [Try retiring a guest](https://github.com/orandobbins2/Virtual-Infrastructure-Licensing#try-a-retirement)
-
-## [VMware Health](https://github.com/orandobbins2/VMware-Health)
-
-**Is the VM busy, or is it waiting for CPU time?** Compare daily and weekly 95th-percentile load with normalized CPU Ready across 120 simulated VMs. In **CPU analysis**, compare `vm-003` with `vm-024` to see how missing measurements change the diagnosis.
-
-[View the dashboard preview](https://github.com/orandobbins2/VMware-Health/blob/main/demo/Preview.png) · [Run the investigation](https://github.com/orandobbins2/VMware-Health#reproduce-an-investigation)
-
-## [Wireless Rollout](https://github.com/orandobbins2/Wireless-Rollout)
-
-**Did the device actually connect?** In this 120-device simulation, 75 pass the configuration check and 55 have a verified connection. Investigate the 20 follow-ups, then replay a failed deployment to see why the rollback preserves an existing profile.
-
-[View the rollout preview](https://github.com/orandobbins2/Wireless-Rollout/blob/main/demo/Preview.png) · [Trace retries and recovery](https://github.com/orandobbins2/Wireless-Rollout#walk-the-evidence)
-
-All four projects run offline with synthetic data. No tenant access or company credentials are needed.
+- **Identity and licensing** · Active Directory, Microsoft Entra ID, Microsoft 365
+- **Infrastructure and endpoints** · VMware, Windows Server, wireless profile deployment
+- **Automation and analytics** · PowerShell, Excel, capacity forecasting, cost modeling
