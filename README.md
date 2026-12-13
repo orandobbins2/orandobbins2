@@ -1,6 +1,6 @@
-# PowerShell for IT operations
+# Infrastructure engineering and IT automation
 
-I build tools that help IT teams understand Microsoft 365 licensing, hybrid identity, virtual infrastructure, and wireless deployments. I got started with a recurring question from colleagues: **How many licenses do we actually need to buy?**
+I use PowerShell and Excel to investigate infrastructure health, automate deployments, and plan licensing purchases. My first licensing tool grew out of a question colleagues kept asking me. **How many licenses do we actually need to buy?**
 
 ## [License Intelligence v2](https://github.com/orandobbins2/License-Intelligence)
 
@@ -11,6 +11,12 @@ A failed group assignment can coexist with a working direct license. I built thi
 **Try a scenario.** [Download the project](https://github.com/orandobbins2/License-Intelligence/archive/refs/heads/main.zip), extract it, and open `demo/License-Intelligence.html`. In **Demand planner**, select E5, enter **60** under **Reclaim from review**, and calculate. The first 25 seats cover existing overuse. The remaining 35 go toward 182 new requests. The order falls from **207 to 147 seats**, avoiding **$40,320** in annual purchases at the illustrative rate.
 
 [Explore the PowerShell engine](https://github.com/orandobbins2/License-Intelligence/blob/main/Engine.ps1) · [Read the calculation rules](https://github.com/orandobbins2/License-Intelligence/blob/main/Methodology.md) · [Review the 80 checks](https://github.com/orandobbins2/License-Intelligence/blob/main/Test.ps1)
+
+## [Virtual Infrastructure Licensing](https://github.com/orandobbins2/Virtual-Infrastructure-Licensing)
+
+**When does the more expensive edition cost less to buy?** In this Excel model, switching one host to Standard uses licenses already on hand and reduces the Windows Server purchase by **$6,400**. The example uses invented prices, 12 fictional hosts and 107 VMs. I checked the allocation against all 4,096 edition combinations.
+
+[See the decision for node-11](https://github.com/orandobbins2/Virtual-Infrastructure-Licensing/blob/main/Environments.png) · [Download the Excel model](https://github.com/orandobbins2/Virtual-Infrastructure-Licensing/raw/refs/heads/main/Licensing.xlsx) · [Try retiring a guest](https://github.com/orandobbins2/Virtual-Infrastructure-Licensing#try-a-retirement)
 
 ## [VMware Health](https://github.com/orandobbins2/VMware-Health)
 
@@ -24,14 +30,4 @@ A failed group assignment can coexist with a working direct license. I built thi
 
 [View the rollout preview](https://github.com/orandobbins2/Wireless-Rollout/blob/main/demo/Preview.png) · [Trace retries and recovery](https://github.com/orandobbins2/Wireless-Rollout#walk-the-evidence)
 
-## [IT Automation Portfolio](https://github.com/orandobbins2/IT-Automation-Portfolio)
-
-Eight hands-on labs with synthetic data and 60 automated checks. Three good places to start:
-
-| Operational question | Engineering approach |
-| --- | --- |
-| [Can a job recover after an interruption?](https://github.com/orandobbins2/IT-Automation-Portfolio/blob/main/Labs/Dispatch.ps1) | Resume from a checkpoint, ignore repeated events, and preserve retries while a device is offline. |
-| [Which workloads need investigation?](https://github.com/orandobbins2/IT-Automation-Portfolio/blob/main/Labs/Health.ps1) | Compare 95th-percentile CPU load with scheduling delays and flag gaps in the measurements. |
-| [Do these records describe the same device?](https://github.com/orandobbins2/IT-Automation-Portfolio/blob/main/Labs/Devices.ps1) | Correlate stable IDs across inventories and surface ambiguous matches for review. |
-
-All four projects run offline with synthetic data. They require no company credentials or tenant access.
+All four projects run offline with synthetic data. No tenant access or company credentials are needed.
