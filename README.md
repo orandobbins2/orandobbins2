@@ -2,15 +2,15 @@
 
 I build tools that help IT teams understand Microsoft 365 licensing, hybrid identity, virtual infrastructure, and wireless deployments. I got started with a recurring question from colleagues: **How many licenses do we actually need to buy?**
 
-## [License Intelligence](https://github.com/orandobbins2/License-Intelligence)
+## [License Intelligence v2](https://github.com/orandobbins2/License-Intelligence)
 
-Two teams can request the same user, and a failed group assignment can coexist with a working direct license. My licensing audit grew out of the need to explain those discrepancies. This offline portfolio edition uses **10,000 fictional identities across eight departments**.
+A failed group assignment can coexist with a working direct license. I built this audit to trace both paths before recommending a purchase. The offline demo uses **10,000 fictional identities across eight departments**. Explore department costs, review individual seats, and test a six-month capacity forecast.
 
-[![License Intelligence dashboard showing subscription utilization, assignment errors and new demand for a fictional tenant](https://raw.githubusercontent.com/orandobbins2/License-Intelligence/main/demo/dashboard.png)](https://github.com/orandobbins2/License-Intelligence)
+[![License Intelligence dashboard showing projected E5 consumption, annual costs and purchase decisions for a fictional tenant](https://raw.githubusercontent.com/orandobbins2/License-Intelligence/main/demo/dashboard.png)](https://github.com/orandobbins2/License-Intelligence)
 
-**Try a scenario.** [Download the project](https://github.com/orandobbins2/License-Intelligence/archive/refs/heads/main.zip), extract it, and open `demo/License-Intelligence.html`. In **Demand planner**, select E5 and model 60 returned seats. Watch how the first 25 cover existing overuse and the remaining 35 reduce the new purchase.
+**Try a scenario.** [Download the project](https://github.com/orandobbins2/License-Intelligence/archive/refs/heads/main.zip), extract it, and open `demo/License-Intelligence.html`. In **Demand planner**, select E5, enter **60** under **Reclaim from review**, and calculate. The first 25 seats cover existing overuse. The remaining 35 go toward 182 new requests. The order falls from **207 to 147 seats**, avoiding **$40,320** in annual purchases at the illustrative rate.
 
-[Explore the PowerShell engine](https://github.com/orandobbins2/License-Intelligence/blob/main/Engine.ps1) · [Read the calculation rules](https://github.com/orandobbins2/License-Intelligence/blob/main/Methodology.md) · [Review the 51 checks](https://github.com/orandobbins2/License-Intelligence/blob/main/Test.ps1)
+[Explore the PowerShell engine](https://github.com/orandobbins2/License-Intelligence/blob/main/Engine.ps1) · [Read the calculation rules](https://github.com/orandobbins2/License-Intelligence/blob/main/Methodology.md) · [Review the 80 checks](https://github.com/orandobbins2/License-Intelligence/blob/main/Test.ps1)
 
 ## [VMware Health](https://github.com/orandobbins2/VMware-Health)
 
